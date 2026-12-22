@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="375.48pt" height="153.294545pt" viewBox="0 0 375.48 153.294545" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 153.294545 
+L 375.48 153.294545 
+L 375.48 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.643636 55.341818 
+L 250.134545 55.341818 
+L 280.570909 85.778182 
+L 280.570909 146.650909 
+L 6.643636 146.650909 
+z
+" clip-path="url(#pabe75f2d19)" style="fill: #dbe5fb; stroke: #dbe5fb; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 6.643636 53.82 
+L 79.690909 53.82 
+L 88.821818 72.081818 
+L 113.170909 72.081818 
+L 122.301818 53.82 
+L 164.912727 53.82 
+L 167.956364 44.689091 
+L 204.48 44.689091 
+L 207.523636 53.82 
+L 248.612727 53.82 
+L 251.377484 53.934351 
+L 254.123354 54.276624 
+L 256.831581 54.844479 
+L 259.483666 55.634039 
+L 262.06149 56.639909 
+L 264.547446 57.855219 
+L 266.924552 59.271666 
+L 269.176569 60.879576 
+L 271.288114 62.667963 
+L 273.244764 64.624613 
+L 275.033152 66.736158 
+L 276.641061 68.988176 
+L 278.057508 71.365281 
+L 279.272818 73.851237 
+L 280.278689 76.429062 
+L 281.068248 79.081146 
+L 281.636104 81.789373 
+L 281.978376 84.535244 
+L 282.092727 87.3 
+L 282.092727 146.650909 
+" clip-path="url(#pabe75f2d19)" style="fill: none; stroke: #2563eb; stroke-width: 2.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 6.643636 55.341818 
+L 250.134545 55.341818 
+L 280.570909 85.778182 
+L 280.570909 146.650909 
+" clip-path="url(#pabe75f2d19)" style="fill: none; stroke: #0f172a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 6.643636 24.905455 
+L 263.830909 24.905455 
+L 311.007273 72.081818 
+L 311.007273 146.650909 
+" clip-path="url(#pabe75f2d19)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #ea580c; stroke-width: 2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.167273 24.905455 
+Q 43.167273 39.362727 43.167273 52.366556 
+" style="fill: none; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 45.767273 47.166556 
+L 43.167273 52.366556 
+L 40.567273 47.166556 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 100.996364 24.905455 
+Q 100.996364 48.493636 100.996364 70.628374 
+" style="fill: none; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 103.596364 65.428374 
+L 100.996364 70.628374 
+L 98.396364 65.428374 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 186.218182 24.905455 
+Q 186.218182 34.797273 186.218182 43.235647 
+" style="fill: none; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 188.818182 38.035647 
+L 186.218182 43.235647 
+L 183.618182 38.035647 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 231.872727 24.905455 
+Q 231.872727 39.362727 231.872727 52.366556 
+" style="fill: none; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 234.472727 47.166556 
+L 231.872727 52.366556 
+L 229.272727 47.166556 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 289.701818 50.776364 
+Q 280.266545 57.928909 271.989529 64.203421 
+" style="fill: none; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 277.704107 63.134027 
+L 271.989529 64.203421 
+L 274.56276 58.990123 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 311.007273 116.214545 
+Q 296.55 116.214545 283.546171 116.214545 
+" style="fill: none; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 288.746171 118.814545 
+L 283.546171 116.214545 
+L 288.746171 113.614545 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="9.687273" y="20.34" transform="rotate(-0 9.687273 20.34)">cage: rays start here (dashed)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="100.996364" y="89.462727" transform="rotate(-0 100.996364 89.462727)">groove in the high-poly</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="186.218182" y="67.244182" transform="rotate(-0 186.218182 67.244182)">raised detail</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(191.968437 132.011139)">low-poly surface</text>
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(226.2025 142.946901)">(thin line)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(315.572727 104.580599)">high-poly</text>
+    <text style="font-size: 11px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(315.572727 115.591986)">(thick line)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pabe75f2d19">
+   <rect x="3.6" y="3.6" width="368.28" height="146.094545"/>
+  </clipPath>
+ </defs>
+</svg>

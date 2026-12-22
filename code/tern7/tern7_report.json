@@ -1,0 +1,53 @@
+{
+  "blockout_tris": 300,
+  "high_tris": {
+    "body": 16552,
+    "bumpers": 3280,
+    "tune": 1646,
+    "volume": 1070,
+    "buttons": 888,
+    "handle": 1680,
+    "flanges": 1528,
+    "antenna": 2300
+  },
+  "high_total": 28944,
+  "low_tris": {
+    "body": 436,
+    "bumpers": 496,
+    "tune": 118,
+    "volume": 78,
+    "buttons": 124,
+    "handle": 176,
+    "flanges": 136,
+    "antenna": 182
+  },
+  "low_total": 1746,
+  "low_faces_before_triangulate": 783,
+  "uv": {
+    "uv_coverage": 0.618,
+    "surface_cm2": 1640.1,
+    "texel_density_px_per_cm": 19.9
+  },
+  "lod0_health": {
+    "verts": 952,
+    "faces": 1746,
+    "triangles": 1746,
+    "non_manifold_edges": 124,
+    "boundary_edges": 124,
+    "zero_area_faces": 0,
+    "loose_verts": 0
+  },
+  "size_mm": [
+    244.2,
+    89.0,
+    322.1
+  ],
+  "lods": [
+    1746,
+    872,
+    348
+  ],
+  "glb0_kb": 1410,
+  "glb1_kb": 1372,
+  "glb2_kb": 1350
+}
