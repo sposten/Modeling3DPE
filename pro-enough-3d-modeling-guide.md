@@ -14,6 +14,8 @@ The hands-on tool is **Blender**, because it's free, runs on Mac, Windows and Li
 
 *Last updated: December 2026, written against Blender 5.3. Menus, shortcuts, versions, prices and license terms change fast, so check the current Blender manual and each vendor's own page. How meshes, normals, UVs and baking work changes very slowly.*
 
+---
+
 ## Part 1: Foundations
 
 ### 1. Why Model? (And the 90-Second History)
